@@ -962,7 +962,7 @@ document.getElementById('mainForm').addEventListener('submit', async function(e)
       eadCard:              await fileToBase64(getFile('eadCard')),
     };
 
-    const SCRIPT_URL = 'YOUR_APPS_SCRIPT_URL_HERE';
+    const SCRIPT_URL = 'https://script.google.com/macros/s/AKfycbxsrjgs0UVlXKYapbsdjvSJ4DtTL-es8kPRfLrptBBfZC6P2xL6NoSYk_un4t1LbM0p/exec';
 
     const resp = await fetch(SCRIPT_URL, {
       method: 'POST',
